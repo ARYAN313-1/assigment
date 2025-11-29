@@ -1,0 +1,31 @@
+Honest AI Usage Statement
+
+I want to clearly state that I completed this project with the help of AI.
+AI assisted me by giving explanations, sample code, styling ideas, debugging steps, and guidance for GitHub and Vercel deployment.
+However, I manually implemented the project, fixed errors, added my own design changes, organized the files, corrected AI mistakes, and made sure everything worked properly.
+This project is a combination of AI assistance and my own understanding, corrections, and implementation.
+
+What I have personally done in this project
+
+Even though I used AI for guidance, I completed many parts of the project myself.
+Here is what I actually did:
+
+I created the entire folder structure (components, pages, data, public, styles).
+ 
+I wrote and edited the code myself based on the AI guidance.
+
+I added my own images, organized them, and fixed image loading issues.
+
+I created all three article pages using dynamic routing ([slug].js).
+
+I connected articles.json to the frontend and displayed real data.
+
+I designed the homepage layout myself (hero section + cards grid).
+
+I applied TailwindCSS styling manually and fixed layout problems.
+
+I solved Next.js errors (Link issues, image issues, missing files).
+
+I handled GitHub setup, .gitignore, removed node_modules, and fixed push errors.
+
+I tested the website, corrected mistakes, and improved the UI for the final version.
