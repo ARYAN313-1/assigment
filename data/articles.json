@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1",
+    "slug": "bharat-election-updates",
+    "title": "Bharat election updates: Key turnout trends today",
+    "summary": "Early trends show increased turnout in urban centres; analysts point at youth voting patterns.",
+    "image": "/images/election.jpg",
+    "author": "A. Reporter",
+    "publishedAt": "2025-11-28T09:30:00.000Z",
+    "content": "<p>The Bharat General Elections witnessed an energetic voter response today as polling booths across the country reported strong turnout from early morning. Urban centres, in particular, saw long queues as young voters stepped out in large numbers. Election officials noted that this year’s turnout is likely to surpass previous records if the pace continues throughout the day.</p><p>In major metro cities including Delhi, Mumbai, Bengaluru, and Kolkata, first-time voters formed a significant portion of the morning turnout. Many cited better awareness, digital campaigns, and increased political engagement as key reasons for their active participation.</p><h3>Key Trends Observed:</h3><ul><li><strong>Rise in youth participation:</strong> Polling stations near colleges and tech parks saw unusually high footfall.</li><li><strong>Strong female turnout:</strong> Several states reported more women voters than men during early voting hours.</li><li><strong>Peaceful voting process:</strong> Apart from minor delays in a few regions, polling remained smooth and well-managed.</li><li><strong>Better accessibility:</strong> Ramps, wheelchairs, and volunteer support improved the voting experience for elderly and disabled citizens.</li></ul><p>Security arrangements at polling centers were tightened, with additional personnel deployed in sensitive constituencies. Officials stated that the Election Commission’s new queue management system reduced waiting time, especially during peak morning hours.</p><p>Political analysts believe that high voter turnout could influence results in closely contested constituencies. They also pointed out that active participation from younger voters may shift overall voting patterns, especially in urban regions with strong competition among national and regional parties.</p><p>As the day progresses, election authorities continue to urge citizens to vote responsibly and follow all guidelines. Final turnout data will be released after polling concludes in all regions.</p><p>With the nation’s eyes on the evolving trends, today’s voter enthusiasm highlights the growing importance of civic engagement and democratic participation in shaping Bharat’s future.</p>",
+    "category": "Politics"
+  },
+
+  {
+    "id": "2",
+    "slug": "how-to-make-perfect-chiwda",
+    "title": "How to make perfect chiwda at home",
+    "summary": "A crispy, quick recipe for a festival snack.",
+    "image": "/images/chiwda.jpg",
+    "author": "Food Desk",
+    "publishedAt": "2025-11-27T07:15:00.000Z",
+    "content": "<p>Chiwda is a popular crunchy snack enjoyed during festive seasons, especially in Maharashtrian households. It’s light, flavorful, and can be prepared quickly with simple ingredients. This homemade version is healthier than packaged snacks and allows you to customize the taste to your liking.</p><h3>Ingredients:</h3><ul><li>2 cups thin poha (flattened rice)</li><li>2 tablespoons peanuts</li><li>1 tablespoon roasted chana dal</li><li>1 teaspoon mustard seeds</li><li>8–10 curry leaves</li><li>1–2 green chilies, sliced</li><li>1 teaspoon turmeric powder</li><li>Salt and sugar to taste</li><li>2 tablespoons oil</li></ul><h3>Instructions:</h3><ol><li>Heat oil in a pan. Add mustard seeds and allow them to crackle.</li><li>Add curry leaves and green chilies, sauté for a few seconds.</li><li>Add peanuts and roasted chana dal. Fry until golden and crisp.</li><li>Reduce heat to low and add thin poha. Mix gently to avoid breaking the flakes.</li><li>Sprinkle turmeric, salt, and a pinch of sugar. Toss until poha is evenly coated.</li><li>Roast on a very low flame for 3–4 minutes until the poha turns crisp.</li><li>Allow the chiwda to cool completely before storing in an airtight container.</li></ol><p>Your delicious homemade chiwda is ready! Serve it with tea, enjoy it as a light snack, or pack it as a travel munch. It stays fresh for more than a week when stored properly.</p>",
+    "category": "Lifestyle"
+  },
+
+  {
+    "id": "3",
+    "slug": "tech-startup-raises-seed",
+    "title": "Local startup raises seed round to scale AI for farmers",
+    "summary": "A seed round will fund product testing across three states.",
+    "image": "/images/startup.jpg",
+    "author": "Business Reporter",
+    "publishedAt": "2025-11-26T12:00:00.000Z",
+    "content": "<p>A promising agritech startup from Pune has successfully raised a seed funding round to expand its AI-driven solutions for farmers. The investment comes from a group of angel investors who see strong potential in technology-enabled agricultural practices.</p><p>The startup’s core product uses artificial intelligence to monitor crop health, predict irrigation requirements, and provide real-time alerts to farmers through a mobile app. Early trials in Maharashtra and Karnataka have shown encouraging results, reducing water usage and improving crop yield.</p><h3>What the Funding Will Support:</h3><ul><li><strong>Field Expansion:</strong> The company plans to deploy its AI system to 20 new villages.</li><li><strong>Research & Development:</strong> Improved crop disease detection using machine learning.</li><li><strong>Mobile App Enhancements:</strong> Regional language support for easier adoption.</li><li><strong>Training Programs:</strong> Workshops to help farmers understand and use digital agriculture tools.</li></ul><p>According to the founders, the mission is to make advanced technology accessible to even small-scale farmers. “AI should not be limited to big industries. It can create meaningful impact at the grassroots level,” said the CEO.</p><p>Industry experts believe that agritech innovations could play a crucial role in addressing farming challenges such as climate changes, unpredictable rainfall, and soil degradation. The new funding is expected to accelerate the startup’s pilot projects and scale operations across multiple states.</p><p>As agriculture continues to evolve, such initiatives demonstrate how technology and traditional farming can work together to build a sustainable future for the country's farmers.</p>",
+    "category": "Business"
+  }
+]
